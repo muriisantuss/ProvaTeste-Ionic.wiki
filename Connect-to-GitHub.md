@@ -32,7 +32,7 @@ Substitua `https://github.com/usuario/myApp.git` pelo URL do seu repositório Gi
 ### 5. **Troque sua branch "master" para "main"**
 
 ```bash
-git branch -M 
+git branch -M main
 ```
 
 ### 6. **Enviar os arquivos para o GitHub**
