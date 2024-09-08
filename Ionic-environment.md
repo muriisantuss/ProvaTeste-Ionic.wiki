@@ -1,4 +1,4 @@
-Aqui estão os primeiros passos para criar um projeto Ionic:
+Claro! Aqui está o passo a passo atualizado para criar um projeto **Ionic Angular**:
 
 ### 1. **Instalar Node.js**
 O Ionic depende do Node.js para funcionar. Certifique-se de que ele esteja instalado em sua máquina.
@@ -14,16 +14,17 @@ npm install -g @ionic/cli
 
 Este comando instalará o Ionic CLI globalmente em seu sistema.
 
-### 3. **Criar um novo projeto Ionic**
-Agora que o Ionic CLI está instalado, você pode criar um novo projeto.
+### 3. **Criar um novo projeto Ionic com Angular**
+Agora que o Ionic CLI está instalado, você pode criar um novo projeto Ionic Angular (Angular é o framework padrão do Ionic).
 
 ```bash
-ionic start myApp blank
+ionic start myApp blank --type=angular
 ```
 
 Neste comando:
 - `myApp` é o nome do seu projeto. Você pode substituí-lo por qualquer nome.
 - `blank` é o tipo de template. O Ionic oferece templates como `tabs` (abas de navegação), `sidemenu` (menu lateral), e `blank` (um projeto vazio para começar do zero).
+- O `--type=angular` especifica que você deseja criar o projeto com o framework Angular.
 
 ### 4. **Navegar até o diretório do projeto**
 Após criar o projeto, vá para o diretório do projeto recém-criado.
