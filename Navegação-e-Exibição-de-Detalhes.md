@@ -29,24 +29,56 @@ Agora, vamos ajustar o HTML da página de detalhes da música (`music-details.pa
 #### Arquivo: `src/app/pages/music-details/music-details.page.html`
 
 ```html
-<ion-header>
+<ion-header [translucent]="true">
   <ion-toolbar>
-    <ion-title>Detalhes da Música</ion-title>
+    <ion-title>music-details</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content>
-  <ion-card *ngIf="musics">
-    <ion-card-header>
-      <ion-card-title>{{ musics.name }}</ion-card-title>
-    </ion-card-header>
-    <ion-card-content>
-      <p><strong>Artista:</strong> {{ musics.nameOfArtist }}</p>
-      <p><strong>Data de Lançamento:</strong> {{ musics.date }}</p>
-      <p><strong>Gênero:</strong> {{ musics.genre }}</p>
-      <p><strong>Álbum:</strong> {{ musics.album }}</p>
-    </ion-card-content>
-  </ion-card>
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">music-details</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-accordion-group>
+    <ion-accordion value="first">
+      <ion-item slot="header" color="light">
+        <ion-label>Music Name:</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">{{musics.name}}</div>
+    </ion-accordion>
+    <ion-accordion value="first">
+      <ion-item slot="header" color="light">
+        <ion-label>Name Artist:</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">{{musics.nameOfArtist}}</div>
+    </ion-accordion>
+    <ion-accordion value="first">
+      <ion-item slot="header" color="light">
+        <ion-label>Realese Date:</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">{{musics.birthday}}</div>
+    </ion-accordion>
+    <ion-accordion value="first">
+      <ion-item slot="header" color="light">
+        <ion-label>Musical Style:</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">{{musics.genre}}</div>
+    </ion-accordion>
+    <ion-accordion value="first">
+      <ion-item slot="header" color="light">
+        <ion-label>Duration:</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">{{musics.duration}}</div>
+    </ion-accordion>
+    <ion-accordion value="first">
+      <ion-item slot="header" color="light">
+        <ion-label>Album Name:</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">{{musics.album}}</div>
+    </ion-accordion>
+  </ion-accordion-group>
 </ion-content>
 ```
 
